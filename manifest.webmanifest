@@ -1,0 +1,57 @@
+{
+  "id": "/aiagentcreatorsguide/",
+  "name": "2026 AI Agent Practical Creator's Guide",
+  "short_name": "Agent Guide",
+  "description": "360 numbered, implementation-focused rules for building reliable, production-grade AI agents. Searchable, trackable, and fully offline.",
+  "start_url": "/aiagentcreatorsguide/index.html",
+  "scope": "/aiagentcreatorsguide/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#f4f5fa",
+  "theme_color": "#4338ca",
+  "categories": ["productivity", "education", "developer tools", "reference"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "./icons/icon-72.png", "sizes": "72x72", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Critical rules",
+      "short_name": "Critical",
+      "description": "Show only Critical-priority rules",
+      "url": "/aiagentcreatorsguide/index.html?priority=Critical",
+      "icons": [{ "src": "./icons/icon-96.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Remaining rules",
+      "short_name": "To do",
+      "description": "Show rules not yet implemented",
+      "url": "/aiagentcreatorsguide/index.html?status=Remaining",
+      "icons": [{ "src": "./icons/icon-96.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Bookmarks",
+      "short_name": "Bookmarks",
+      "description": "Show bookmarked rules",
+      "url": "/aiagentcreatorsguide/index.html?status=Bookmarked",
+      "icons": [{ "src": "./icons/icon-96.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ],
+  "screenshots": [
+    { "src": "./screenshots/screenshot-narrow.png", "sizes": "540x960", "type": "image/png", "form_factor": "narrow", "label": "Searchable list of 360 agent engineering rules with progress tracking" },
+    { "src": "./screenshots/screenshot-wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Desktop view with domain filters and production-readiness progress" }
+  ]
+}

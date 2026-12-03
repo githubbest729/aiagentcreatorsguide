@@ -1,0 +1,6 @@
+# 2026 AI Agent Practical Creator's Guide
+User-agent: *
+Allow: /
+
+Sitemap: https://githubbest729.github.io/aiagentcreatorsguide/sitemap.xml
+# Canonical: https://githubbest729.github.io/aiagentcreatorsguide/
